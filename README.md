@@ -33,3 +33,6 @@ One-quarter snapshot; results show relationships, not proven causes.
 ![Why](why.jpg)
 ![Who](who.jpg)
 ![Follow-up](followup.jpg)
+
+---
+**Mohamed Elashiri** | Data Analyst | [LinkedIn](https://linkedin.com/in/mohamed-elashiri-1b5930227)
