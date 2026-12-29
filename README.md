@@ -29,7 +29,7 @@ Logistic regression: ROC AUC 0.905, recall 70%, precision 74%, accuracy 84% (bas
 One-quarter snapshot; results show relationships, not proven causes.
 
 ## Dashboard
-![Overview](overview.png)
-![Why](why.png)
-![Who](who.png)
-![Follow-up](followup.png)
+![Overview](overview.jpg)
+![Why](why.jpg)
+![Who](who.jpg)
+![Follow-up](followup.jpg)
